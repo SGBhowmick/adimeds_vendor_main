@@ -1,16 +1,32 @@
-# adimeds_vendor_main
 
-A new Flutter project.
+# Adhimeds Vendor App
 
-## Getting Started
+Adhimeds Vendor is a powerful management dashboard built with Flutter, designed specifically for pharmaceutical distributors and medicine suppliers. It provides the essential tools to manage inventory, process bulk B2B orders, and monitor business growth within the Adhimeds ecosystem.
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+### 🚀 Key Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Inventory Management: Effortlessly add, update, and track medicine stock levels with batch and expiry date monitoring.
+* Order Processing: Streamlined workflow to accept, prepare, and dispatch bulk orders from healthcare providers.
+* Dynamic Pricing: Ability to set custom pricing, discounts, and tax configurations for different medicine categories.
+* Sales Analytics: Visual reports and dashboards to track daily revenue, top-selling products, and order trends.
+* Store Configuration: Manage shop profiles, operating hours, and serviceability regions.
+* Digital Invoicing: Automated generation of GST-compliant invoices and tax reports for every transaction.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🛠 Tech Stack
+
+* Framework: Flutter
+* State Management: BLoC (Business Logic Component)
+* Database: Integration with cloud databases for real-time inventory synchronization.
+* Reporting: PDF generation libraries for professional invoicing and data export.
+
+### 📁 Project Architecture
+
+The project maintains a strict separation of concerns to handle high-volume data efficiently:
+
+* Presentation Layer: Contains UI components, themes, and BLoC files (Events & States).
+* Domain Layer: Holds the core business logic, entities, and use cases.
+* Data Layer: Manages API calls, data models, and local storage implementations.
+
+
+*Empowering pharmaceutical suppliers with digital-first distribution tools.*
