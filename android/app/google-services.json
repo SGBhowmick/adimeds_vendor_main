@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "838876201590",
+    "project_id": "adhimedspharama",
+    "storage_bucket": "adhimedspharama.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838876201590:android:e58b0ecb71845ea0ef9557",
+        "android_client_info": {
+          "package_name": "com.adhimedsvendor.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCk3vOr-dVLhCKzvvRL2scls_OLJg-TiR0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
